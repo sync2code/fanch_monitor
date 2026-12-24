@@ -1,5 +1,6 @@
 stages:
   - code_sync
 include: #引用项目
-  - project: 'tz-test/ci-templates'
+  - project: 'poper-inc/ci-templates'
+    ref: 'RD-298_tengzhen.li_20261221_sync_tag_to_github'
     file: '/mirror/github_sync_ssh.yml'
